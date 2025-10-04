@@ -1,0 +1,72 @@
+@font-face {
+    font-family: "roboto" ;
+    src: url("./AnyConv.com__Roboto_Condensed-Bold.woff2") format("woff2"), 
+    url("./AnyConv.com__Roboto_Condensed-Regular.woff") format("woff");
+
+}
+@font-face {
+    font-family: "roboto bold";
+    src: url(./AnyConv.com__Roboto_Condensed-Bold.woff2) format("woff2"),
+    url("./AnyConv.com__Roboto_Condensed-Bold.woff"), format("woff");
+
+}
+@font-face {
+    font-family: "roboto thin";
+    src: url("./AnyConv.com__Roboto_Condensed-Thin.woff") format("woff");
+}
+
+
+article {
+    background-image: url(./img\ 1.png);
+    box-sizing: border-box;
+    width: 350px;
+    height: 460px;
+}
+
+header {
+    width: 270px;
+    height: 106px;
+    padding: 40px;
+
+}
+
+p {
+   font-family: "roboto thin";
+   text-transform: uppercase;
+   letter-spacing: 4px;
+   width: 130px;
+   height: 14px;
+   margin-top: 0;
+   color: white;
+   opacity: 0.5;
+}
+
+abbr {
+    text-decoration: none;
+}
+
+h1 {
+    font-family: "roboto bold";
+    text-transform: capitalize;
+    width: 270px;
+    height: 72px;
+    letter-spacing: 2px;
+    color: white;
+    margin-bottom: 200px;
+}
+
+button {
+    font-family: "roboto bold";
+    font-weight: 14;
+    text-transform: uppercase;
+    width: 126px;
+    height: 44px;
+    border: none;
+    border-radius: 5%;
+    background-color: #a4f422;
+}
+
+button:hover {
+    background-color: white;
+    color: #0073c4;
+}
